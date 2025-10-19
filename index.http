@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>p5 VR Test</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="https://p5xr.org/dist/p5xr.js"></script>
+</head>
+<body style="margin:0">
+<script>
+function setup() {
+  createVRCanvas();
+  setVRBackgroundColor(50, 0, 80);
+}
+
+function draw() {
+  setVRCursor();
+  fill(255, 200, 0);
+  translate(0, 0, -2);
+  box(0.5);
+}
+</script>
+</body>
+</html>
